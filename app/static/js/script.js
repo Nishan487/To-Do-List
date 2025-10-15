@@ -1,0 +1,1 @@
+console.log("to_do_app javascript loaded")

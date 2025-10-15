@@ -1,0 +1,200 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container{
+    max-width: 800px;
+    margin: auto;
+    padding: auto;
+
+}
+header{
+    background: #0f6da8;
+    color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+ 
+}
+header h1{
+    margin: 0;
+    font-size: 28px;
+    text-align: center;
+    letter-spacing: 1px;
+
+}
+nav{
+    margin-top: 10px;
+    text-align: center;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 500;
+    transition: color 0.3s ease;
+}
+nav a:hover{
+    color: #ffcc00;
+}
+footer{
+    text-align: center;
+    background: #141516;
+    color: #ffffff;
+    padding: 15px 0;
+    font-size: 14px;
+    box-shadow:0 -2px 8px rgba(0,0,0,0.1);
+
+}
+footer p{
+    margin: 0;
+
+}
+.flash.success{
+    color: green;
+}
+.flash.danger{
+    color: red;
+}
+.flash.info{
+    color: blue;
+}
+/* .flash.warning{
+    color: orange;
+} */
+
+.login-box{
+    max-width:400px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.login-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.form-group{
+    margin-bottom: 20px;
+
+}
+.form-group label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+
+}
+.form-group input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #211111;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+.btn{
+    width: 100%;
+    padding: 12px;
+    background: #0f6da8;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+.btn:hover{
+    background-color: #0066b3;
+}
+.task-box{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.task-form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.task-form input[type="text"]{
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.task-form.btn{
+    padding: 12px 20px;
+
+    font-size: 16px;
+    
+}
+.task-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.task-table th,
+.task-table td{
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+.task-table th{
+    background-color: #f2f2f2;
+}
+.btn btn-clear{
+    background-color: #ff4d4d;
+    color: white;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    text-decoration: none;
+
+}
+.btn btn-clear:hover{
+    background-color: #e60000;
+}
+.badge{
+    padding: 5px 10px;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+
+}
+.badge.pending{
+    background-color: #f0ad4e;
+}
+.badge.completed{
+    background-color: #5cb85c;
+}
+.badge.working{
+    background-color: #0275d8;
+}
+.btn-small{
+    padding: 6px 12px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+
+}
+.btn-small:hover{
+    background-color: darkgray;
+}   
+.btn-clear{
+    background-color: #ff4d4d;
+    margin-bottom: 10px;
+}
+.btn-clear:hover{
+    background-color: #e60000;
+}
